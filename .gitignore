@@ -3,3 +3,6 @@ rendered.html
 github-markdown*.css
 /.DS_Store
 /*.png
+
+# 个人主页（502ea9a 已从版本库移除，仅保留本地副本）
+/website/
