@@ -13,16 +13,16 @@
 
 ## 把想法，做成作品。
 
-你好，我是 **xx / xxyouka**。我喜欢从生活里的小问题出发，把想法做成可以使用的东西：有时是一个小程序，有时是一套识别系统，偶尔也讲一个关于猫的故事。
+你好，我是 **xx / xxyouka**。我喜欢从生活里的小问题出发，把想法做成可以使用的东西：有时是一个小程序，有时是一套识别系统，偶尔也做个小游戏。
 
 *I build mini programs, AI applications and interactive experiences, turning ideas into things people can use.*
 
 <details>
 <summary>第一次来？从这里开始</summary>
 
-- 想看真实产品？看看 [校园猫猫的档案和设计](#user-content-校园猫猫)。
-- 对 AI 感兴趣？看看 [pet-id 如何识别猫咪个体](#user-content-pet-id)。
-- 想先体验点什么？打开 [一只猫的第九条命](https://jiutiaoming.pages.dev/)。
+- 想先玩点什么？打开 [猫猫拆螺丝](https://xxyouka.me/apps/catgame/)。
+- 想看真实的校园产品？看看 [猫猫共护档案](https://xxyouka.me/apps/campus-cats/)。
+- 对 AI 感兴趣？看看 [pet-id 如何识别猫咪个体](https://xxyouka.me/work/pet/)。
 - 想看完整作品集（可搜索、带交互演示）？去 [xxyouka.me ↗](https://xxyouka.me/)。
 
 </details>
@@ -37,26 +37,45 @@
 
 <sub>01 / 数字产品 · 微信小程序</sub>
 
-让校园里的猫咪信息可以被记录、查找和持续维护。围绕个体档案连接相册、相遇记录与救助进展。  
-[公开代码：核心档案版](https://github.com/xxyouka/campus-cat-platform)
+在微信里查猫档案、看地图、打卡。含校园在用版和可部署的核心档案版。  
+[站点详情](https://xxyouka.me/work/cat/)　·　[公开代码](https://github.com/xxyouka/campus-cat-platform)
+
+### TestPilot AI
+
+<sub>02 / 工具 · 软件测试</sub>
+
+运行网站功能测试，用截图和录屏复查失败原因。  
+[站点详情](https://xxyouka.me/work/testpilot/)
 
 ### pet-id
 
-<sub>02 / AI 探索 · 个体检索</sub>
+<sub>03 / AI 探索 · 个体检索</sub>
 
-从检测、特征提取到检索，探索如何区分外观相似的宠物个体。2026-11-12 修正评测中，融合模型在 5 折 1,040 条离线留出查询上，Top-1 为 88.5%，Top-3 为 96.1%。
+上传猫咪照片，从档案库里找可能是同一只猫的候选。2026-11-12 修正评测中，融合模型在 5 折 1,040 条离线留出查询上，Top-1 为 88.5%，Top-3 为 96.1%。  
+[站点详情](https://xxyouka.me/work/pet/)
 
-### [一只猫的第九条命 ↗](https://jiutiaoming.pages.dev/)
+### 猫猫共护档案
 
-<sub>03 / 互动创作 · H5</sub>
+<sub>04 / 数字产品 · 公开档案</sub>
 
-以流浪猫的生命旅程为线索，通过四次选择走向不同结局，把分支叙事、插画和声音组合成可体验的作品。
+查校园猫地图和个体档案，跟进救助、绝育与领养。  
+[打开档案](https://xxyouka.me/apps/campus-cats/)　·　[站点详情](https://xxyouka.me/work/archive/)
 
-### 双人食刻
+### MEOWFIX
 
-<sub>04 / 生活工具 · 微信小程序</sub>
+<sub>05 / AI 应用 · 猫行为评估</sub>
 
-围绕两个人的日常餐桌，把共享菜谱、点菜、库存和做饭轮值放进同一个空间。
+填写猫咪行为问卷，获得初步评估和七天照护计划。  
+[打开网页](https://meowfix.pages.dev/)　·　[站点详情](https://xxyouka.me/work/meowfix/)
+
+### 猫猫拆螺丝
+
+<sub>06 / 互动创作 · 独立游戏</sub>
+
+按顺序拆螺丝闯关，救出猫咪，再布置猫屋。  
+[玩网页版](https://xxyouka.me/apps/catgame/)　·　[站点详情](https://xxyouka.me/work/screws/)
+
+<sub>站点上还有喵档、喵一眼、CatLens、键迹、识猫接入归档和 Next Crop，共 <b>14 件作品</b> → [xxyouka.me/work/ ↗](https://xxyouka.me/work/)</sub>
 
 ---
 
@@ -64,9 +83,11 @@
 
 ## 一些顺手做出来的工具。
 
+- **[缄默 · Reticence](https://github.com/xxyouka/Reticence)** — 把人物、地点和事件钉上线索墙，拉线梳理关系。Flutter · Riverpod · Drift　·　[站点案例](https://xxyouka.me/work/reticence/)
+- **[盘析 · DiskScope](https://github.com/xxyouka/diskscope)** — 在 Windows 上找出占空间的大文件和目录，预览后清理。Python · PySide6　·　[站点案例](https://xxyouka.me/work/diskscope/)
 - **[弹幕音乐播放器](https://github.com/xxyouka/danmu-player)** — 把音乐、同步歌词与 B 站弹幕放在一起的桌面播放器。Electron · React · TypeScript
 - **[BitClock](https://github.com/xxyouka/BitClock)** — 用像素风界面记录和回顾电脑使用时间。Tauri · Svelte · Rust
-- **[Reticence](https://github.com/xxyouka/Reticence)**　·　**[天机阁](https://github.com/xxyouka/tianjige)** — 更多实验和作品。
+- **[天机阁](https://github.com/xxyouka/tianjige)** — 更多实验和作品。
 
 ---
 
