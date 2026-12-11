@@ -4,5 +4,5 @@ github-markdown*.css
 /.DS_Store
 /*.png
 
-# 个人主页（502ea9a 已从版本库移除，仅保留本地副本）
+# 个人网站源码：独立仓库 xxyouka-site，说明见 仓库说明.md
 /website/
