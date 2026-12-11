@@ -3,7 +3,7 @@
   <img src="assets/folio-20261102-light.svg" alt="xx · XXYOUKA — 数字产品、AI 与互动作品" width="100%">
 </picture>
 
-**导航**　[作品](#user-content-一些正在生长的作品)　/　[公开项目](#user-content-一些顺手做出来的工具)　/　[关于与工具](#user-content-工作台抽屉)
+**导航**　[作品集网站 ↗](https://xxyouka.me/)　/　[作品](#user-content-一些正在生长的作品)　/　[公开项目](#user-content-一些顺手做出来的工具)　/　[关于与工具](#user-content-工作台抽屉)
 
 [邮件联系 ↗](mailto:1420272691@qq.com)
 
@@ -23,6 +23,7 @@
 - 想看真实产品？看看 [校园猫猫的档案和设计](#user-content-校园猫猫)。
 - 对 AI 感兴趣？看看 [pet-id 如何识别猫咪个体](#user-content-pet-id)。
 - 想先体验点什么？打开 [一只猫的第九条命](https://jiutiaoming.pages.dev/)。
+- 想看完整作品集（可搜索、带交互演示）？去 [xxyouka.me ↗](https://xxyouka.me/)。
 
 </details>
 
@@ -88,4 +89,4 @@
 
 ---
 
-<sub>ISSUE 01 · 2026　—　[GitHub](https://github.com/xxyouka)　·　[邮箱](mailto:1420272691@qq.com)</sub>
+<sub>ISSUE 01 · 2026　—　[xxyouka.me](https://xxyouka.me/)　·　[GitHub](https://github.com/xxyouka)　·　[邮箱](mailto:1420272691@qq.com)</sub>
